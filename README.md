@@ -37,6 +37,5 @@ This project focuses on analyzing sales and profitability data to identify busin
 - Orange Workflow – Machine learning model
 - Screenshots – Dashboard visualizations
 
-## Skills Demonstrated
-Data Cleaning | EDA | SQL | Excel | Power BI | Data Visualization | Correlation Analysis | Regression Analysis | Machine Learning
+
 
